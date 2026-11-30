@@ -1,0 +1,21 @@
+class Solution {
+    public void rotate(int[] nums, int k) {
+        int n=nums.length;
+        if(n==1 || n==0) return;
+        k=k%n;
+        if(k==0) return;
+        reverse(nums,0,n-1);
+        reverse(nums,0,k-1);
+        reverse(nums,k,n-1);
+        
+    }
+    public void reverse(int[] nums, int low, int high){
+        while(low<high){
+        int a = nums[high];
+        nums[high] = nums[low];
+        nums[low] = a;
+        high--;
+        low++;
+        }
+    }
+}
