@@ -1,6 +1,6 @@
 class Solution {
     public String frequencySort(String s) {
-        Map<Character,Integer> mp = new HashMap<>();
+        Map<Character,Integer> mp = new LinkedHashMap<>();
         for(char c : s.toCharArray()){
             mp.put(c,mp.getOrDefault(c,0)+1);
         }
